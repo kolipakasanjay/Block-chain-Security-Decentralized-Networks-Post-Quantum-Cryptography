@@ -1,0 +1,13 @@
+https://repo.anaconda.com/archive/Anaconda3-2025.06-1-Windows-x86_64.exe
+
+Package:
+
+pip install opencv-python
+pip install tensorflow
+pip install keras
+pip install Flask
+pip install streamlit
+pip install django
+pip install django-crispy-forms==1.14.0
+pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+pip
